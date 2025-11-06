@@ -10,4 +10,6 @@ website or cli. Here is the CLI command:
 typst c heart.typ
 ```
 
-![GIF of the animation][./assets/output.gif]
+Preview the heart animation here: [GIF of the animation](./assets/output.gif).
+
+Not adding the preview here because the GIF turned out to be 57 MB :p
